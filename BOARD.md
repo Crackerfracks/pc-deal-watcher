@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-11-29 16:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-11-29 18:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -72,7 +72,7 @@ No recent deals.
 |---|---|---|---|
 | 🚨 $109.99 | [MSI B650 Gaming Plus WiFi Gaming Motherboard $109.99 + Free Shipping](https://slickdeals.net/f/20398443-msi-b650-gaming-plus-wifi-gaming-motherboard-109-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4 days ago | live as far as known |
 | ✅ $130.2 | [ASUS ROG STRIX B850-A GAMING WIFI R2 AMD AM5 B850 ATX Motherboard w/ 14+2+1 Power Stages $130.20 + Free Shipping](https://slickdeals.net/f/20413461-asus-rog-strix-b850-a-gaming-wifi-r2-amd-am5-b850-atx-motherboard-w-14-2-1-power-stages-130-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 2 days ago | live as far as known |
-| $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 47h ago | live as far as known |
+| $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 2 days ago | live as far as known |
 
 ### ASUS ProArt B850-Creator (two x8 slots) (target $260) — in Build B (AM5) two-card option
 
@@ -121,7 +121,7 @@ No recent deals.
 | Price | Deal | Posted | Status |
 |---|---|---|---|
 | ✅ $68.99 | [MSI MPG A850GS 850W 80+ Gold Full Modular ATX 3.1 & PCIe 5.1 Gaming Power Supply $68.99 + Free Shipping](https://slickdeals.net/f/20399643-msi-mpg-a850gs-850w-80-gold-full-modular-atx-3-1-pcie-5-1-gaming-power-supply-68-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4 days ago | live as far as known |
-| ✅ $72.34 | [[AC] $72.34 / 850W Cooler Master MWE Gold V3 ATX 3.1 Full Modular Power Supply Unit at Amazon](https://slickdeals.net/f/20425824-ac-72-34-850w-cooler-master-mwe-gold-v3-atx-3-1-full-modular-power-supply-unit-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 32h ago | live as far as known |
+| ✅ $72.34 | [[AC] $72.34 / 850W Cooler Master MWE Gold V3 ATX 3.1 Full Modular Power Supply Unit at Amazon](https://slickdeals.net/f/20425824-ac-72-34-850w-cooler-master-mwe-gold-v3-atx-3-1-full-modular-power-supply-unit-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 34h ago | live as far as known |
 
 ### 1000W Gold power supply (target $140, lowest seen in 90 days $89.99) — in Only if adding a 3090 later
 
@@ -145,6 +145,6 @@ _Past cases and cooling deals stayed live about 2h (median of 3)._
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| $1539.99 | [iBUYPOWER Element Gaming PC: Ryzen 7 8700F, RX 9070 GRE (12GB), 16GB DDR5, 1TB SSD $1539.99 — parts ~$1,489, saves ~$-51](https://slickdeals.net/f/20383539-ibuypower-element-gaming-pc-ryzen-7-8700f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-1539-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
-| $1599.99 | [STORMCRAFT SIRIUS Gaming PC AMD Ryzen 5 9600X AMD Radeon 9070 16GB - AI Powered 16GB DDR5 6000MHz RGB 1 TB NVMe SSD 650W PSU $1599.99 — parts ~$1,559, saves ~$-41](https://slickdeals.net/f/20423259-stormcraft-sirius-gaming-pc-amd-ryzen-5-9600x-amd-radeon-9070-16gb-ai-powered-16gb-ddr5-6000mhz-rgb-1-tb-nvme-ssd-650w-psu-1599-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 39h ago | live as far as known |
-| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 15h ago | live as far as known |
+| $1539.99 | [iBUYPOWER Element Gaming PC: Ryzen 7 8700F, RX 9070 GRE (12GB), 16GB DDR5, 1TB SSD $1539.99 — parts ~$1,489, saves ~$-51](https://slickdeals.net/f/20383539-ibuypower-element-gaming-pc-ryzen-7-8700f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-1539-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| $1599.99 | [STORMCRAFT SIRIUS Gaming PC AMD Ryzen 5 9600X AMD Radeon 9070 16GB - AI Powered 16GB DDR5 6000MHz RGB 1 TB NVMe SSD 650W PSU $1599.99 — parts ~$1,559, saves ~$-41](https://slickdeals.net/f/20423259-stormcraft-sirius-gaming-pc-amd-ryzen-5-9600x-amd-radeon-9070-16gb-ai-powered-16gb-ddr5-6000mhz-rgb-1-tb-nvme-ssd-650w-psu-1599-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 41h ago | live as far as known |
+| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 17h ago | live as far as known |
