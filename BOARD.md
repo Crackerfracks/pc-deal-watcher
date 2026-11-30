@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-11-30 14:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-11-30 16:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -18,7 +18,7 @@ Prices come from deal titles, so open the link to confirm.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 2h ago | live as far as known |
+| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4h ago | live as far as known |
 | $524.69 | [$524.69 / ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Gaming Graphics Card at Amazon](https://slickdeals.net/f/20399421-524-69-asus-dual-radeon-rx-9060-xt-16gb-gddr6-gaming-graphics-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
 
 ### RTX 5070 Ti 16GB (target $900, lowest seen in 90 days $990) — in Stretch card
@@ -29,7 +29,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| 🏬 $800 | [[Central Computers] Black Friday Doorbusters: Ryzen 7 9800X3D CPU $300, Ryzen 5 5600 CPU $79.99, ASUS RX 9070 XT GPU $800 & More (Mostly In-Store Only)](https://slickdeals.net/f/20411196-central-computers-black-friday-doorbusters-ryzen-7-9800x3d-cpu-300-ryzen-5-5600-cpu-79-99-asus-rx-9070-xt-gpu-800-more-mostly-in-store-only?utm_source=rss&utm_content=def&utm_medium=RSS2) | 3 days ago | live as far as known |
+| 🏬 $800 | [[Central Computers] Black Friday Doorbusters: Ryzen 7 9800X3D CPU $300, Ryzen 5 5600 CPU $79.99, ASUS RX 9070 XT GPU $800 & More (Mostly In-Store Only)](https://slickdeals.net/f/20411196-central-computers-black-friday-doorbusters-ryzen-7-9800x3d-cpu-300-ryzen-5-5600-cpu-79-99-asus-rx-9070-xt-gpu-800-more-mostly-in-store-only?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4 days ago | live as far as known |
 
 ### RTX 3090 24GB (target $1000) — in Later second card
 
@@ -146,6 +146,6 @@ _Past cases and cooling deals stayed live about 2h (median of 3)._
 | Price | Deal | Posted | Status |
 |---|---|---|---|
 | $1539.99 | [iBUYPOWER Element Gaming PC: Ryzen 7 8700F, RX 9070 GRE (12GB), 16GB DDR5, 1TB SSD $1539.99 — parts ~$1,489, saves ~$-51](https://slickdeals.net/f/20383539-ibuypower-element-gaming-pc-ryzen-7-8700f-rx-9070-gre-12gb-16gb-ddr5-1tb-ssd-1539-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
-| $1599 | [CyberPowerPC Gaming PC, AMD Ryzen 7 9800X3D, AMD Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD $1599 @Walmart — parts ~$2,017, saves ~$418](https://slickdeals.net/f/20439261-cyberpowerpc-gaming-pc-amd-ryzen-7-9800x3d-amd-radeon-rx-9070-gre-12gb-32gb-ddr5-2tb-ssd-1599-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2) | 9h ago | live as far as known |
+| $1599 | [CyberPowerPC Gaming PC, AMD Ryzen 7 9800X3D, AMD Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD $1599 @Walmart — parts ~$2,017, saves ~$418](https://slickdeals.net/f/20439261-cyberpowerpc-gaming-pc-amd-ryzen-7-9800x3d-amd-radeon-rx-9070-gre-12gb-32gb-ddr5-2tb-ssd-1599-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2) | 11h ago | live as far as known |
 | $1599.99 | [STORMCRAFT SIRIUS Gaming PC AMD Ryzen 5 9600X AMD Radeon 9070 16GB - AI Powered 16GB DDR5 6000MHz RGB 1 TB NVMe SSD 650W PSU $1599.99 — parts ~$1,559, saves ~$-41](https://slickdeals.net/f/20423259-stormcraft-sirius-gaming-pc-amd-ryzen-5-9600x-amd-radeon-9070-16gb-ai-powered-16gb-ddr5-6000mhz-rgb-1-tb-nvme-ssd-650w-psu-1599-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 3 days ago | live as far as known |
-| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 37h ago | live as far as known |
+| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 39h ago | live as far as known |
