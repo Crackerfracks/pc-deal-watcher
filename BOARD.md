@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-02 14:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-02 16:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -29,7 +29,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| 🏬 $800 | [[Central Computers] Black Friday Doorbusters: Ryzen 7 9800X3D CPU $300, Ryzen 5 5600 CPU $79.99, ASUS RX 9070 XT GPU $800 & More (Mostly In-Store Only)](https://slickdeals.net/f/20411196-central-computers-black-friday-doorbusters-ryzen-7-9800x3d-cpu-300-ryzen-5-5600-cpu-79-99-asus-rx-9070-xt-gpu-800-more-mostly-in-store-only?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
+| 🏬 $800 | [[Central Computers] Black Friday Doorbusters: Ryzen 7 9800X3D CPU $300, Ryzen 5 5600 CPU $79.99, ASUS RX 9070 XT GPU $800 & More (Mostly In-Store Only)](https://slickdeals.net/f/20411196-central-computers-black-friday-doorbusters-ryzen-7-9800x3d-cpu-300-ryzen-5-5600-cpu-79-99-asus-rx-9070-xt-gpu-800-more-mostly-in-store-only?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
 
 ### RTX 3090 24GB (target $1000) — in Later second card
 
@@ -109,9 +109,7 @@ No recent deals.
 
 ### 1TB NVMe SSD (target $90, lowest seen in 90 days $71.11) — in Cheaper start for both builds
 
-| Price | Deal | Posted | Status |
-|---|---|---|---|
-| ✅ $71.11 | [Crucial P3 1TB NVMe M.2 SSD (CT1000P3SSD8) $71.11 + Free Shipping](https://slickdeals.net/f/20395212-crucial-p3-1tb-nvme-m-2-ssd-ct1000p3ssd8-71-11-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
+No recent deals.
 
 ## Power supplies
 
