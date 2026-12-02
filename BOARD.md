@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-02 10:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-02 12:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -18,7 +18,7 @@ Prices come from deal titles, so open the link to confirm.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 46h ago | live as far as known |
+| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 2 days ago | live as far as known |
 | $524.69 | [$524.69 / ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Gaming Graphics Card at Amazon](https://slickdeals.net/f/20399421-524-69-asus-dual-radeon-rx-9060-xt-16gb-gddr6-gaming-graphics-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
 
 ### RTX 5070 Ti 16GB (target $900, lowest seen in 90 days $990) — in Stretch card
@@ -69,7 +69,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| 🚨 $109.99 | [MSI B650 Gaming Plus WiFi Gaming Motherboard $109.99 + Free Shipping](https://slickdeals.net/f/20398443-msi-b650-gaming-plus-wifi-gaming-motherboard-109-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| 🚨 $109.99 | [MSI B650 Gaming Plus WiFi Gaming Motherboard $109.99 + Free Shipping](https://slickdeals.net/f/20398443-msi-b650-gaming-plus-wifi-gaming-motherboard-109-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
 | ✅ $130.2 | [ASUS ROG STRIX B850-A GAMING WIFI R2 AMD AM5 B850 ATX Motherboard w/ 14+2+1 Power Stages $130.20 + Free Shipping](https://slickdeals.net/f/20413461-asus-rog-strix-b850-a-gaming-wifi-r2-amd-am5-b850-atx-motherboard-w-14-2-1-power-stages-130-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
 | $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
 
