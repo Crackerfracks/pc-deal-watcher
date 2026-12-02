@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-02 18:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-02 20:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -52,7 +52,7 @@ No recent deals.
 | Price | Deal | Posted | Status |
 |---|---|---|---|
 | ✅ $369.99 | [AMD Ryzen 7 9800X3D CPU w/ Rosewill FROSTMAX 240mm LCD ARGB Gaming AIO CPU Cooler = $369 @ Newegg $369.99](https://slickdeals.net/f/20397543-amd-ryzen-7-9800x3d-cpu-w-rosewill-frostmax-240mm-lcd-argb-gaming-aio-cpu-cooler-369-newegg-369-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
-| ✅ $369.99 | [[AC] $369.99* / AMD Ryzen 7 9800X3D 4.7 GHz 8-Core 16-Thread AM5 Desktop Processor at Amazon](https://slickdeals.net/f/20402367-ac-369-99-amd-ryzen-7-9800x3d-4-7-ghz-8-core-16-thread-am5-desktop-processor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| ✅ $369.99 | [[AC] $369.99* / AMD Ryzen 7 9800X3D 4.7 GHz 8-Core 16-Thread AM5 Desktop Processor at Amazon](https://slickdeals.net/f/20402367-ac-369-99-amd-ryzen-7-9800x3d-4-7-ghz-8-core-16-thread-am5-desktop-processor-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
 | ✅ $369.99 | [AMD Ryzen 7 9800X3D + Rosewill FROSTMAX 240mm LCD ARGB Gaming AIO CPU Cooler $369.99](https://slickdeals.net/f/20415993-amd-ryzen-7-9800x3d-rosewill-frostmax-240mm-lcd-argb-gaming-aio-cpu-cooler-369-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
 
 ### Ryzen 7 5700G (target $170) — in Build A (AM4)
