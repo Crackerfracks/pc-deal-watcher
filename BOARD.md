@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-03 04:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-03 06:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -68,7 +68,7 @@ No recent deals.
 | Price | Deal | Posted | Status |
 |---|---|---|---|
 | ✅ $130.2 | [ASUS ROG STRIX B850-A GAMING WIFI R2 AMD AM5 B850 ATX Motherboard w/ 14+2+1 Power Stages $130.20 + Free Shipping](https://slickdeals.net/f/20413461-asus-rog-strix-b850-a-gaming-wifi-r2-amd-am5-b850-atx-motherboard-w-14-2-1-power-stages-130-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
-| $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
+| $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
 
 ### ASUS ProArt B850-Creator (two x8 slots) (target $260) — in Build B (AM5) two-card option
 
