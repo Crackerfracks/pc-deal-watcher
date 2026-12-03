@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-03 12:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-03 14:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -138,5 +138,5 @@ _Past cases and cooling deals stayed live about 2h (median of 3)._
 | Price | Deal | Posted | Status |
 |---|---|---|---|
 | $1599 | [CyberPowerPC Gaming PC, AMD Ryzen 7 9800X3D, AMD Radeon RX 9070 GRE 12GB, 32GB DDR5, 2TB SSD $1599 @Walmart — parts ~$2,017, saves ~$418](https://slickdeals.net/f/20439261-cyberpowerpc-gaming-pc-amd-ryzen-7-9800x3d-amd-radeon-rx-9070-gre-12gb-32gb-ddr5-2tb-ssd-1599-walmart?utm_source=rss&utm_content=def&utm_medium=RSS2) | 3 days ago | live as far as known |
-| $1599.99 | [STORMCRAFT SIRIUS Gaming PC AMD Ryzen 5 9600X AMD Radeon 9070 16GB - AI Powered 16GB DDR5 6000MHz RGB 1 TB NVMe SSD 650W PSU $1599.99 — parts ~$1,559, saves ~$-41](https://slickdeals.net/f/20423259-stormcraft-sirius-gaming-pc-amd-ryzen-5-9600x-amd-radeon-9070-16gb-ai-powered-16gb-ddr5-6000mhz-rgb-1-tb-nvme-ssd-650w-psu-1599-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
-| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4 days ago | live as far as known |
+| $1599.99 | [STORMCRAFT SIRIUS Gaming PC AMD Ryzen 5 9600X AMD Radeon 9070 16GB - AI Powered 16GB DDR5 6000MHz RGB 1 TB NVMe SSD 650W PSU $1599.99 — parts ~$1,559, saves ~$-41](https://slickdeals.net/f/20423259-stormcraft-sirius-gaming-pc-amd-ryzen-5-9600x-amd-radeon-9070-16gb-ai-powered-16gb-ddr5-6000mhz-rgb-1-tb-nvme-ssd-650w-psu-1599-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| $1719.99 | [BUYPOWER Element Gaming PC, AMD Ryzen 9 9900X, Radeon RX 9070 GRE 12GB $1,719.99 $1719.99 — parts ~$1,659, saves ~$-61](https://slickdeals.net/f/20431071-buypower-element-gaming-pc-amd-ryzen-9-9900x-radeon-rx-9070-gre-12gb-1-719-99-1719-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
