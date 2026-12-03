@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-03 20:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-03 22:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -66,7 +66,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| ✅ $130.2 | [ASUS ROG STRIX B850-A GAMING WIFI R2 AMD AM5 B850 ATX Motherboard w/ 14+2+1 Power Stages $130.20 + Free Shipping](https://slickdeals.net/f/20413461-asus-rog-strix-b850-a-gaming-wifi-r2-amd-am5-b850-atx-motherboard-w-14-2-1-power-stages-130-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| ✅ $130.2 | [ASUS ROG STRIX B850-A GAMING WIFI R2 AMD AM5 B850 ATX Motherboard w/ 14+2+1 Power Stages $130.20 + Free Shipping](https://slickdeals.net/f/20413461-asus-rog-strix-b850-a-gaming-wifi-r2-amd-am5-b850-atx-motherboard-w-14-2-1-power-stages-130-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
 | $152.06 | [GIGABYTE B850 AORUS Elite WIFI7 ICE AMD AM5 ATX Motherboard $152.06 + Free Shipping](https://slickdeals.net/f/20418477-gigabyte-b850-aorus-elite-wifi7-ice-amd-am5-atx-motherboard-152-06-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
 
 ### ASUS ProArt B850-Creator (two x8 slots) (target $260) — in Build B (AM5) two-card option
@@ -77,7 +77,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| ✅ $86.19 | [ASUS TUF GAMING B550-PLUS WIFI II AM4 ATX AMD Motherboard $86.19 + Free Shipping](https://slickdeals.net/f/20413425-asus-tuf-gaming-b550-plus-wifi-ii-am4-atx-amd-motherboard-86-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| ✅ $86.19 | [ASUS TUF GAMING B550-PLUS WIFI II AM4 ATX AMD Motherboard $86.19 + Free Shipping](https://slickdeals.net/f/20413425-asus-tuf-gaming-b550-plus-wifi-ii-am4-atx-amd-motherboard-86-19-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
 
 ## Memory (RAM)
 
@@ -113,7 +113,7 @@ No recent deals.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| ✅ $72.34 | [[AC] $72.34 / 850W Cooler Master MWE Gold V3 ATX 3.1 Full Modular Power Supply Unit at Amazon](https://slickdeals.net/f/20425824-ac-72-34-850w-cooler-master-mwe-gold-v3-atx-3-1-full-modular-power-supply-unit-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 5 days ago | live as far as known |
+| ✅ $72.34 | [[AC] $72.34 / 850W Cooler Master MWE Gold V3 ATX 3.1 Full Modular Power Supply Unit at Amazon](https://slickdeals.net/f/20425824-ac-72-34-850w-cooler-master-mwe-gold-v3-atx-3-1-full-modular-power-supply-unit-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
 
 ### 1000W Gold power supply (target $140, lowest seen in 90 days $89.99) — in Only if adding a 3090 later
 
