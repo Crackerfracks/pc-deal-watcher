@@ -1,6 +1,6 @@
 # Deals board
 
-Updated 2026-12-03 22:07 UTC. Every deal from the last 7 days that matched a part on the
+Updated 2026-12-04 00:07 UTC. Every deal from the last 7 days that matched a part on the
 watch list, cheapest first. ✅ means at or under the target price (those also
 sent a phone alert). 🚨 means a great deal (10%+ and $25+ under target, or a prebuilt
 worth $250+ more than its parts). 🏬 means in-store pickup only (no alert sent).
@@ -12,13 +12,13 @@ Prices come from deal titles, so open the link to confirm.
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| $699 | [9AM PT: GIGABYTE Eagle GeForce RTX 5060 Ti 16GB GDDR7 PCI Express 5.0 x8 ATX Graphics Card GV-N506TEAGLEMAX OC-16GD $699](https://slickdeals.net/f/20415297-9am-pt-gigabyte-eagle-geforce-rtx-5060-ti-16gb-gddr7-pci-express-5-0-x8-atx-graphics-card-gv-n506teaglemax-oc-16gd-699?utm_source=rss&utm_content=def&utm_medium=RSS2) | 6 days ago | live as far as known |
+| $699 | [9AM PT: GIGABYTE Eagle GeForce RTX 5060 Ti 16GB GDDR7 PCI Express 5.0 x8 ATX Graphics Card GV-N506TEAGLEMAX OC-16GD $699](https://slickdeals.net/f/20415297-9am-pt-gigabyte-eagle-geforce-rtx-5060-ti-16gb-gddr7-pci-express-5-0-x8-atx-graphics-card-gv-n506teaglemax-oc-16gd-699?utm_source=rss&utm_content=def&utm_medium=RSS2) | 7 days ago | live as far as known |
 
 ### RX 9060 XT 16GB (target $430, lowest seen in 90 days $449.99) — in Backup card for both builds
 
 | Price | Deal | Posted | Status |
 |---|---|---|---|
-| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 3 days ago | live as far as known |
+| $489.99 | [ASUS Dual Radeon RX 9060 XT 16GB GDDR6 PCI Express 5.0 x16 ATX Graphics Card $489.99](https://slickdeals.net/f/20442321-asus-dual-radeon-rx-9060-xt-16gb-gddr6-pci-express-5-0-x16-atx-graphics-card-489-99?utm_source=rss&utm_content=def&utm_medium=RSS2) | 4 days ago | live as far as known |
 
 ### RTX 5070 Ti 16GB (target $900, lowest seen in 90 days $990) — in Stretch card
 
